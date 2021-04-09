@@ -15,7 +15,7 @@ I want to answer the questions:
 
 The analysis I will perform can be seen in fig. 1. In the figure it is possible to see that analyses taking a long time are the genome assembly using canu which will take approximately 11h, aligning reads using BWA which will take approximately 5h and feature counting using HTSeq which will take around 8h. Furthermore, one can see that both the annotation of the genome and the aligning of the clean RNA-reads need to be done before the feature counting can be done. 
 
-![](https://github.com/Hugodahlberg/Genome-Analysis/blob/main/Genomanalys.png)
+![](https://github.com/Hugodahlberg/Genome-Analysis/blob/main/images/Genomanalys.png)
 Figure 1. Workflow of the project. Showing different analysis steps with its corresponding software, approximate running time, input and output.
 
 ### •	What is the time frame for your project? Can you define some time checkpoints for when you should have finished certain analyses? When do you need to have finished running all the softwares so you can start to analyze the data? 
