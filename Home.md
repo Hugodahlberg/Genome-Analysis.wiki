@@ -24,7 +24,17 @@ As it is stated in appendix 3 in the student manual, I should have completed the
 
 ### •	What types of data will you be handling? How much space do you need in order to store the data? (You might not know that in advance, but pay attention to this as you work and manage your available space!) 
 
-The types of data I will be handling can be seen in fig. 1. Exactly how much space I need is something that I do not know right now. However, the 10 raw RNA read-files are approximately 2GB each and the 10 raw DNA read-files are approximately the same size. Meaning that the total space of the raw data is approximately 40 GB (more than what I am possible to store in UPPMAX). 
+The types of data I will be handling can be seen in fig. 1. Exactly how much space I need is something that I do not know right now. However, the 21 raw RNA read-files are approximately 1-1.5GB each (table 1) and the 6 raw DNA read-files are approximately 450 MB (table 2). Meaning that the total space of the raw data is approximately 40 GB (more than what I am possible to store in UPPMAX). 
+
+
+
+**Table 1.** Size of each RNA-raw-data-file with its filename where it is possible to see that they are in fastq format. In the end it is possible to see the total size of all files.
+***
+![](https://github.com/Hugodahlberg/Genome-Analysis/blob/main/images/Rawdata_RNA.png)
+
+***
+**Table 2.** The filename of each DNA-raw-data-file with its corresponding size. In the end it is possible to see the total size of all files.
+![](https://github.com/Hugodahlberg/Genome-Analysis/blob/main/images/Rawdata_DNA.png)
 
 ### •	How will you organize your data? (see “Project Organization”) 
 
