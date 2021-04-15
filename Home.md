@@ -44,3 +44,7 @@ I will organize my working directory thinking of the five useful tips from the s
 -	Keep data files with unique and informative names
 -	It is handy to generate folder or file numbers that start with a number
 -	(Big) data files should be compressed
+
+The structure of my working directory can be seen in fig. 2.
+![](https://github.com/Hugodahlberg/Genome-Analysis/blob/main/images/Organization.png)
+**Figure 2.** The structure of my working directory with only folders showing.
