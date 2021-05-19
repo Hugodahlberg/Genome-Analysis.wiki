@@ -8,3 +8,7 @@ I am using canu for the DNA assembly as it was suggested in the student manual f
 ![](https://github.com/Hugodahlberg/Genome-Analysis/blob/main/images/F1.large.jpg)
 
 Canu stages share an interface for binary on-disk stores (databases) as well as parallel store construction. In all stages, the first step constructs an indexed store of input sequences, generates a k-mer histogram, constructs an indexed store of all-vs-all overlaps, and collates summary statistics. The correction stage (green) selects the best overlaps to use for correction, estimates corrected read lengths, and generates corrected reads. The trimming stage (red) identifies unsupported regions in the input and trims or splits reads to their longest supported range. The assembly stage (purple) makes a final pass to identify sequencing errors; constructs the best overlap graph; and outputs contigs, an assembly graph, and summary statistics.
+
+
+###Result and evaluation
+The most interesting output from the canu script is the contig-file (called "assembly.contigs.fasta"). To evaluate the contigs I used both quast and mummerplot. The evaluation shows that I have three different contigs, one that is ~2.3kbp, another that is ~44kbp, and the big one is ~2571kbp. The full report on the quast result can be found [here](https://github.com/Hugodahlberg/Genome-Analysis/blob/main/genome_analysis_project/analysis/02_quast/quast_results/results_2021_04_14_15_13_28/report.pdf).
