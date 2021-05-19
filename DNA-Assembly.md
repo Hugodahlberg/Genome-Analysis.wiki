@@ -15,3 +15,5 @@ The most interesting output from the canu script is the contig-file (called "ass
 ![](https://github.com/Hugodahlberg/Genome-Analysis/blob/main/genome_analysis_project/analysis/03_mummer/mummer.png)
 
 Although it is not a straight line from the bottom left corner to the top right corner one can see that my long contig is aligned to the reference genome, which is the genome that Christel _et. al_ assembled. Why the blue line looks like it does is because of the nature of prokaryotes genomes. A prokaryotes' genome is circular and therefore has not a constant starting point, this can be seen in the mummerplot where the line breaks. It reaches the bottom of the diagram before it reaches the right hand side, but the exact x-value where the line reaches the bottom of the diagram it continues from the top of the diagram. Meaning that the two sequences are the same but shifted some kbp between each other. Why the line goes from top left to bottom right instead of bottom left to top right is because the reference is aligned with the reverse strand of the contig. 
+
+All in all, the assembly is similar to the one in the article so it looks good. 
