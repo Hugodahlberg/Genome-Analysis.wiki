@@ -25,4 +25,4 @@ Table 2. The table shows the 23* mostly differentially expressed CDS product whe
 
 
 
-*Since I got a lot of hypothetical proteins in my assembly and there was a lot of them that were in the top of mostly differentially expressed, I did the analysis again but without the hypothetical proteins to more easily get a more biologically interpretation of my results. 
+*Since I got a lot of hypothetical proteins in my assembly and there was a lot of them that were in the top of the mostly differentially expressed, I did the analysis again but without the hypothetical proteins to more easily get a more biologically interpretation of my results. This means that a lot of reads that were mapped to hypothetical proteins and had differential expression are not included. However, they can be found [here](https://github.com/Hugodahlberg/Genome-Analysis/blob/main/genome_analysis_project/analysis/10_DESeq2/DiffExp_analysis_with_DESeq2.html)
